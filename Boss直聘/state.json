@@ -26,6 +26,40 @@
       "date": "2026-11-30",
       "source": "user",
       "note": "详情页显示「继续沟通」，用户已自行打招呼；已批准补发跟进自荐（话术库第二节）"
+    },
+    {
+      "job": "AI Agent 前端负责人",
+      "company": "Shopee",
+      "salary": "40-70K·15薪",
+      "href": "/job_detail/b234882bb06087030nN90t-6FVVR.html",
+      "date": "2026-12-04",
+      "sentAt": "2026-12-04 17:06 CST",
+      "source": "agent",
+      "greetingVersion": "v2.7",
+      "status": "sent_delivered",
+      "note": "Chrome AppleScript JS 桥发送。证据：会话列表「12月04日 朱女士Shopee招聘者 [送达]」，正文与草稿逐字一致；发送后输入框清空、发送按钮回到 disabled。会话建立于 15:17，期间两次因发送按钮 disabled 守卫中止，未发出任何测试文本"
+    },
+    {
+      "job": "前端全栈工程师（React + RN + Agent 协同）",
+      "company": "北京浩泓科技",
+      "salary": "25-50K",
+      "href": "/job_detail/7486c8df6de634a00nxy09y-F1JV.html",
+      "date": "2026-12-07",
+      "sentAt": "2026-12-07 15:26 CST",
+      "source": "agent",
+      "greetingVersion": "v2.7",
+      "status": "sent_delivered",
+      "note": "Chrome AppleScript JS 桥发送。证据：会话列表「岳元北京浩泓科技产品经理 [送达]」，正文与草稿逐字一致；发送后输入框清空、按钮回到 disabled"
+    },
+    {
+      "job": "前端研发工程师（与「资深前端开发（管理方向&C端经验）」同公司同JD重复发布）",
+      "company": "深圳灵动",
+      "salary": "30-45K",
+      "href": "/job_detail/8108ff6e71712acc0n152Ni7F1ZR.html",
+      "date": "2026-12-04",
+      "source": "user",
+      "status": "already_contacted_read",
+      "note": "本轮未发送。证据：会话列表「12月04日 韩女士深圳灵动招聘者 [已读]」并回复 [玫瑰]；14:02 用户已发招呼，14:56 已答复城市/到岗/薪资。本轮目标岗 /job_detail/0e7afa941f7cb4500nx_29W6F1RY.html（25-50K·15薪）详情页仍显示「立即沟通」，但同公司同JD已有活跃会话，按去重红线跳过，是否另发待用户决定"
     }
   ],
   "pendingReview": [
@@ -65,6 +99,12 @@
       "result": "partial",
       "reason": "浏览器通道恢复（node-repl + in-app-browser SDK）。搜索北京前端20-50K档得15个职位；详情页核实5个：星河觉醒30-60K·15薪与HiDream.ai 20-40K·15薪值得投，BOSS直聘自有岗限应届排除，海思欣满前端班主任为培训销售岗排除；Meshy/海南数据/星河觉醒显示用户已自行打招呼。用户批准发HiDream+星河觉醒跟进，因内置浏览器面板未打开（NATIVE_BROWSER_VIEWPORT_UNAVAILABLE）尚未执行点击。剩余10个职位待核实",
       "contactedCount": 0
+    },
+    {
+      "date": "2026-12-08",
+      "result": "partial",
+      "reason": "通道改为 Chrome AppleScript JS 桥（用户已开启「允许 Apple 事件中的 JavaScript」，Chrome 已登录）。本轮批准发 3 条：Shopee（12-04 17:06）与北京浩泓科技（12-07 15:26）发送成功并确认 [送达]；深圳灵动因同公司重复岗已于 12-04 由用户联系、招聘者已读并回复，按去重红线跳过未发。未发 HiDream，未发其余岗位，未加附件。全程无验证码/安全校验/登录墙。遗留问题一：state.json 严重滞后，聊天页存在十余条用户自行发送的会话未入库（元石、九章云极、中信证券、点点互动、镁信健康、中电信人工智能、竞技世界、上海易博图、中数睿智、阳光出行、乐信圣文、花房集团、中科汇泊久久、诚云科技、塔斯汀、枫悦互动、网易有道、北京未来量化等），待授权后补录。遗留问题二：12-04 10:50 发给元石的招呼含「首屏 -15%、页面加载提速 44%」，该数字不在资深前端主稿且未独立复核，违反话术库红线，建议更正口径。遗留问题三：11-30 那 10 个未核实职位无 href 存档，不可追溯",
+      "contactedCount": 2
     }
   ]
 }
